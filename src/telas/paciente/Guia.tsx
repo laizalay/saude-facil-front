@@ -53,6 +53,10 @@ export function Guia() {
         Ligue <a href="tel:192" className="font-bold underline underline-offset-4">192 (SAMU)</a> ou vá a uma emergência.
       </Aviso>
 
+      <BotaoLink para="/pre-triagem" icone="duvida" variante="secundario" className="mb-6">
+        Prefiro conversar e contar o que sinto
+      </BotaoLink>
+
       {carregando && !dados ? <Carregando /> : erro ? <ErroCarregar mensagem={erro} tentarDeNovo={recarregar} /> : (
         <fieldset>
           <legend className="mb-3 font-titulo text-[1.4rem] font-extrabold">O que você quer cuidar?</legend>
