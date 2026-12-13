@@ -10,6 +10,7 @@ import { NaoEncontrada } from '@/telas/NaoEncontrada'
 import { Inicio } from '@/telas/paciente/Inicio'
 import { Agendar } from '@/telas/paciente/Agendar'
 import { Guia } from '@/telas/paciente/Guia'
+import { PreTriagem } from '@/telas/paciente/PreTriagem'
 import { Consultas } from '@/telas/paciente/Consultas'
 import { DetalheConsulta } from '@/telas/paciente/DetalheConsulta'
 import { Clinicas } from '@/telas/paciente/Clinicas'
@@ -61,6 +62,7 @@ export default function App() {
           <Route path="/inicio" element={<Protegido perfis={P}><Inicio /></Protegido>} />
           <Route path="/agendar" element={<Protegido perfis={P}><Agendar /></Protegido>} />
           <Route path="/guia" element={<Protegido perfis={P}><Guia /></Protegido>} />
+          <Route path="/pre-triagem" element={<Protegido perfis={P}><PreTriagem /></Protegido>} />
           <Route path="/consultas" element={<Protegido perfis={P}><Consultas /></Protegido>} />
           <Route path="/consultas/:id" element={<Protegido perfis={P}><DetalheConsulta /></Protegido>} />
           <Route path="/clinicas" element={<Protegido perfis={P}><Clinicas /></Protegido>} />
